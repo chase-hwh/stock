@@ -1,0 +1,2 @@
+server:
+  port: 8080   # 端口号，浏览器里访问 localhost:8080
